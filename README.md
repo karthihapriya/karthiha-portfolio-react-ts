@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Karthihapriya Portfolio (React + Vite)
 
 ## Run
@@ -15,3 +16,6 @@
 
 ## Editing content
 All text lives in `src/data.js`. To make the project title clickable, set `url` on the project.
+=======
+# karthiha-portfolio-react-ts
+>>>>>>> a332727cb6e10b86776e762d7f92d25e11d9d450
